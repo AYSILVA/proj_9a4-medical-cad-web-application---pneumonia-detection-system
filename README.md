@@ -1,0 +1,2 @@
+# proj_9a4-medical-cad-web-application---pneumonia-detection-system
+A production-ready web application for medical computer-aided diagnosis that analyzes chest X-rays to detect pneumonia using CLAHE preprocessing and CNN inference. Features a modern glassmorphism UI design with real-time image processing visualization, side-by-side comparison views, and confidence-based diagnostic results displayed in an intuitive
